@@ -1,0 +1,6 @@
+{
+  "name": "MentorMatch",
+  "description": "AI-powered academic and industry mentor matching platform with skill extraction, compatibility scoring, and mentor comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

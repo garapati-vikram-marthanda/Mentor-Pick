@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F4F1EA;
+    color: #1A1A1A;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Newsreader', 'Playfair Display', Georgia, serif;
+  }
+}
+
+.editorial-paper {
+  background-color: #FAF8F5;
+  border: 1px solid #E2DED4;
+}
+
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2DED4;
+  box-shadow: 0 1px 3px 0 rgba(26, 26, 26, 0.04);
+}
+
+.editorial-card:hover {
+  border-color: #C5BFB2;
+}
+
+.editorial-badge {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.glass-panel {
+  background: rgba(250, 248, 245, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #E2DED4;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #EFECE4;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #D8D3C5;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #A8A295;
+}
+
